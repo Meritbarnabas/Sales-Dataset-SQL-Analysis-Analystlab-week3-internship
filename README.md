@@ -70,7 +70,6 @@ The dataset was imported into SQL Server and reviewed for:
 * Microsoft Word
 
 ## Author
-[Merit Barnabas]
 
-[Your Name]
+[Merit Barnabas]
 AnalystLab Africa Data Analytics Intern
